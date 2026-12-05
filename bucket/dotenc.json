@@ -1,10 +1,10 @@
 {
-  "version": "0.16.0",
+  "version": "0.16.1",
   "description": "Git-native encrypted environments powered by your SSH keys",
   "homepage": "https://github.com/dotenc/dotenc",
   "license": "MIT",
-  "url": "https://github.com/dotenc/dotenc/releases/download/v0.16.0/dotenc-windows-x64.zip",
-  "hash": "sha256:a5d2fd30308ff1f2fd493d65c0eaec0dc12e9bd12c5d41e1b99d9480939f86c6",
+  "url": "https://github.com/dotenc/dotenc/releases/download/v0.16.1/dotenc-windows-x64.zip",
+  "hash": "sha256:b8d567523743079cdb597ccae9302626fe6b69ae72e143b9cdfee7019942bb2e",
   "bin": [["dotenc-windows-x64.exe", "dotenc"]],
   "checkver": {
     "github": "https://github.com/dotenc/dotenc"
